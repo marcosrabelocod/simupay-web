@@ -1,1 +1,23 @@
-<p>fazer-pedido works!</p>
+<section class="checkout-container">
+    <h2>Cadastrar Novo Pedido</h2>
+
+    <div class="form-group">
+        <label>
+            Descrição do Produto
+            <input type="text" [(ngModel)]="descricao" class="form-input" placeholder="ex: Teclado Mecânico">
+        </label>
+            
+        <label >
+            Valor(R$)
+            <input type="number" [(ngModel)]="valor" class="form-input" placeholder="R$: 0.00">
+        </label>
+
+        <button (click)="salvarPedido()" class="btn-pagar">
+            Salvar no Banco de Dados
+        </button>
+    </div>
+
+    <div *ngIf="mensagem" class="status-box">
+        <strong>Status:</strong>{{mensagem}}
+    </div>
+</section>
