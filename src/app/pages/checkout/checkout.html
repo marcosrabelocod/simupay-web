@@ -1,0 +1,31 @@
+<section class="checkout-container">
+    <h2>Simupay Checkout</h2>
+
+    <div class="form-group">
+
+        <label>
+            ID do pedido:
+            <input type="number" [(ngModel)]="pedidoId" class="form-input">
+        </label>
+
+        <label >
+            Metodo de Pagamento:
+            <select [(ngModel)]="metodo" class="form-input">
+                <option value="CARTAO">Cartão de Crèdito</option>
+                <option value="PIX">PIX</option>
+            </select>
+        </label>
+
+        <label *ngIf="metodo === 'CARTAO'">
+            Número do Cartão:
+            <input type="text" [(ngModel)]="numeroCartao" class="form-input">
+        </label>
+
+        <button (click) ="fazerPagamento()" class="btn-pagar">
+            Pagar-Agora 
+        </button>
+    </div>
+    <div *ngIf="mensagem" class="status-box">
+            <strong>Status:</strong>{{mensagem}}>
+    </div>
+</section>

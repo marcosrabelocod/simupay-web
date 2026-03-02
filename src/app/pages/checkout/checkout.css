@@ -1,0 +1,47 @@
+.checkout-container{
+    max-width: 400px;
+    margin: 50px auto;
+    font-family: sans-serif;
+    padding: 20px;
+    border:1px solid #ccc;
+    border-radius: 8px;
+}
+
+h2{
+    text-align: center;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.form-pagar{
+   padding: 12px;
+    background: #28a745;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-pagar:hover{
+    background-color: 218838;
+}
+
+.status-box{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    border-left: 5px solid #007bff;
+}
